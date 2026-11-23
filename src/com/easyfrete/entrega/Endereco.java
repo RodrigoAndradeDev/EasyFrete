@@ -1,4 +1,4 @@
-package com.easyfrete.model;
+package com.easyfrete.entrega;
 
 public class Endereco {
 

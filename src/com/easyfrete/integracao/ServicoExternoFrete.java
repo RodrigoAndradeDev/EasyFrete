@@ -1,6 +1,5 @@
-package com.easyfrete.adapter;
+package com.easyfrete.integracao;
 
-// Simula servico externo
 public class ServicoExternoFrete {
 
 	public double calcularValorFrete(

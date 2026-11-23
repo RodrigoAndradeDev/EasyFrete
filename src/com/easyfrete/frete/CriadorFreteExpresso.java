@@ -1,7 +1,4 @@
-package com.easyfrete.factory;
-
-import com.easyfrete.strategy.CalculoFrete;
-import com.easyfrete.strategy.FreteExpresso;
+package com.easyfrete.frete;
 
 public class CriadorFreteExpresso extends CriadorCalculoFrete {
 	

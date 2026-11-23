@@ -1,7 +1,7 @@
-package com.easyfrete.adapter;
+package com.easyfrete.integracao;
 
-import com.easyfrete.model.Entrega;
-import com.easyfrete.strategy.CalculoFrete;
+import com.easyfrete.entrega.Entrega;
+import com.easyfrete.frete.CalculoFrete;
 
 public class FreteTerceirizadoAdapter implements CalculoFrete {
 	

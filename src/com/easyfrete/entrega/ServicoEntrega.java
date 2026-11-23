@@ -1,13 +1,10 @@
-package com.easyfrete.service;
+package com.easyfrete.entrega;
 
 import java.util.List;
 import java.util.UUID;
-
-import com.easyfrete.enums.StatusEntrega;
-import com.easyfrete.model.Entrega;
-import com.easyfrete.observer.EntregaObserver;
-
 import java.util.ArrayList;
+
+import com.easyfrete.notificacao.EntregaObserver;
 
 public class ServicoEntrega {
 

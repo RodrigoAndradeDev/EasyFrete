@@ -1,4 +1,4 @@
-package com.easyfrete.enums;
+package com.easyfrete.entrega;
 
 public enum TipoEntrega {
 	ECONOMICA,

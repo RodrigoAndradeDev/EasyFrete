@@ -1,8 +1,7 @@
-package com.easyfrete.factory;
+package com.easyfrete.frete;
 
-import com.easyfrete.adapter.FreteTerceirizadoAdapter;
-import com.easyfrete.adapter.ServicoExternoFrete;
-import com.easyfrete.strategy.CalculoFrete;
+import com.easyfrete.integracao.FreteTerceirizadoAdapter;
+import com.easyfrete.integracao.ServicoExternoFrete;
 
 public class CriadorFreteTerceirizado extends CriadorCalculoFrete {
 	

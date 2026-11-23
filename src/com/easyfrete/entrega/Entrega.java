@@ -1,9 +1,6 @@
-package com.easyfrete.model;
+package com.easyfrete.entrega;
 
 import java.util.UUID;
-
-import com.easyfrete.enums.StatusEntrega;
-import com.easyfrete.enums.TipoEntrega;
 
 public class Entrega {
 
@@ -34,6 +31,53 @@ public class Entrega {
         this.tipo = tipo;
         this.valorFrete = 0.0;
         this.status = StatusEntrega.AGUARDANDO;
+    }
+    
+    public static class Builder {
+
+        private Cliente cliente;
+        private Endereco origem;
+        private Endereco destino;
+        private double peso;
+        private double distancia;
+        private TipoEntrega tipo;
+
+        public Builder cliente(Cliente cliente) {
+            this.cliente = cliente;
+            return this;
+        }
+
+        public Builder origem(Endereco origem) {
+            this.origem = origem;
+            return this;
+        }
+
+        public Builder destino(Endereco destino) {
+            this.destino = destino;
+            return this;
+        }
+
+        public Builder peso(double peso) {
+            this.peso = peso;
+            return this;
+        }
+
+        public Builder distancia(double distancia) {
+            this.distancia = distancia;
+            return this;
+        }
+
+        public Builder tipo(TipoEntrega tipo) {
+            this.tipo = tipo;
+            return this;
+        }
+
+        public Entrega build() {
+            return new Entrega(
+                cliente, origem, destino,
+                peso, distancia, tipo
+            );
+        }
     }
 
 	public UUID getId() {

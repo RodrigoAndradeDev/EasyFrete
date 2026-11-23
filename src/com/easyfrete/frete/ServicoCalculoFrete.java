@@ -1,7 +1,6 @@
-package com.easyfrete.service;
+package com.easyfrete.frete;
 
-import com.easyfrete.model.Entrega;
-import com.easyfrete.strategy.CalculoFrete;
+import com.easyfrete.entrega.Entrega;
 
 public class ServicoCalculoFrete {
 	

@@ -1,6 +1,6 @@
-package com.easyfrete.strategy;
+package com.easyfrete.frete;
 
-import com.easyfrete.model.Entrega;  
+import com.easyfrete.entrega.Entrega;  
 
 public class FreteExpresso implements CalculoFrete {
 

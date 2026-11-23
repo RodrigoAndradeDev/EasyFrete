@@ -1,6 +1,6 @@
-package com.easyfrete.observer;
+package com.easyfrete.notificacao;
 
-import com.easyfrete.model.Entrega;
+import com.easyfrete.entrega.Entrega;
 
 public class EntregaConsoleObserver implements EntregaObserver {
 

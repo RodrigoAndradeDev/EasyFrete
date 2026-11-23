@@ -1,9 +1,9 @@
-package com.easyfrete.observer;
+package com.easyfrete.notificacao;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import com.easyfrete.model.Entrega;
+import com.easyfrete.entrega.Entrega;
 
 public class EntregaHistoricoObserver implements EntregaObserver {
 

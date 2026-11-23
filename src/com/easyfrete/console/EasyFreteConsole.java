@@ -3,19 +3,22 @@ package com.easyfrete.console;
 import java.util.Scanner;
 import java.util.UUID;
 
-import com.easyfrete.builder.EntregaBuilder;
-import com.easyfrete.enums.StatusEntrega;
-import com.easyfrete.enums.TipoEntrega;
-import com.easyfrete.factory.*;
-import com.easyfrete.model.Cliente;
-import com.easyfrete.model.Endereco;
-import com.easyfrete.model.Entrega;
-import com.easyfrete.observer.EntregaConsoleObserver;
-import com.easyfrete.observer.EntregaHistoricoObserver;
-import com.easyfrete.proxy.CalculoFreteProxy;
-import com.easyfrete.service.ServicoCalculoFrete;
-import com.easyfrete.service.ServicoEntrega;
-import com.easyfrete.strategy.CalculoFrete;
+import com.easyfrete.entrega.Cliente;
+import com.easyfrete.entrega.Endereco;
+import com.easyfrete.entrega.Entrega;
+import com.easyfrete.entrega.ServicoEntrega;
+import com.easyfrete.entrega.StatusEntrega;
+import com.easyfrete.entrega.TipoEntrega;
+import com.easyfrete.frete.CalculoFrete;
+import com.easyfrete.frete.CalculoFreteProxy;
+import com.easyfrete.frete.CriadorCalculoFrete;
+import com.easyfrete.frete.CriadorFreteAgendado;
+import com.easyfrete.frete.CriadorFreteEconomico;
+import com.easyfrete.frete.CriadorFreteExpresso;
+import com.easyfrete.frete.CriadorFreteTerceirizado;
+import com.easyfrete.frete.ServicoCalculoFrete;
+import com.easyfrete.notificacao.EntregaConsoleObserver;
+import com.easyfrete.notificacao.EntregaHistoricoObserver;
 
 public class EasyFreteConsole {
 
@@ -26,8 +29,8 @@ public class EasyFreteConsole {
 	private final EntregaConsoleObserver consoleObserver = new EntregaConsoleObserver();
 	private final EntregaHistoricoObserver historicoObserver = new EntregaHistoricoObserver();
 	
-	private boolean consoleObserverAtivo = false;
-	private boolean historicoObserverAtivo = false;
+	private boolean consoleObserverAtivo = true;
+	private boolean historicoObserverAtivo = true;
 	
 	// ==========================================
 	// INICIALIZAÇÃO
@@ -132,7 +135,7 @@ public class EasyFreteConsole {
 		
 		TipoEntrega tipo = selecionarTipoEntrega();
 		
-		Entrega entrega = new EntregaBuilder()
+		Entrega entrega = new Entrega.Builder()
 			.cliente(cliente)
 			.origem(origem)
 			.destino(destino)
